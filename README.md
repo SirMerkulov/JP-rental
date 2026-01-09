@@ -153,8 +153,6 @@ src/
 │       ├── db/migration/      # Резервные SQL скрипты (ручное выполнение)
 │       └── application.properties
 ├── docker-compose.yml         # Конфигурация Docker Compose для PostgreSQL
-├── start-db.sh               # Скрипт запуска БД
-└── stop-db.sh                # Скрипт остановки БД
 └── test/
     └── ru/teamscore/sportsrental/
         └── service/           # Модульные тесты
